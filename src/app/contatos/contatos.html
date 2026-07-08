@@ -1,0 +1,123 @@
+<!-- contatos.html -->
+
+<!-- BANNER TOPO -->
+<header class="banner">
+  <div class="banner-overlay">
+    <h1 class="banner-title">Hotel Fazenda Paraíso</h1>
+    <p class="banner-subtitle">Fale conosco, será um prazer atender você</p>
+  </div>
+</header>
+
+<!-- MENU HORIZONTAL -->
+<nav class="menu">
+  <ul class="menu-list">
+    <li><a routerLink="/home" class="menu-link">Home</a></li>
+    <li><a routerLink="/quartos" class="menu-link">Quartos</a></li>
+    <li><a routerLink="/fazendinha" class="menu-link">Fazendinha</a></li>
+    <li><a routerLink="/quem-somos" class="menu-link">Quem Somos</a></li>
+    <li><a routerLink="/contatos" class="menu-link active">Contatos</a></li>
+  </ul>
+</nav>
+
+<!-- CORPO DO SITE -->
+<main class="content" id="contatos">
+
+  <h1 class="page-title">Entre em Contato</h1>
+  <p class="page-subtitle">
+    Preencha o formulário abaixo com seus dados e comentário.
+    Nossa equipe retornará o contato o mais breve possível.
+  </p>
+
+  <section class="form-section">
+    <form class="contact-form" #contatoForm="ngForm" (ngSubmit)="onSubmit(contatoForm)">
+
+      @if (enviado()) {
+        <div class="alert-sucesso">
+          ✅ Dados enviados com sucesso! Em breve entraremos em contato.
+        </div>
+      }
+
+      @if (erro()) {
+        <div class="alert-erro">
+          ⚠️ Não foi possível enviar seus dados. Tente novamente mais tarde.
+        </div>
+      }
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nome">Nome</label>
+          <input
+            type="text"
+            id="nome"
+            name="nome"
+            placeholder="Digite seu nome"
+            [(ngModel)]="contato.nome"
+            required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="seuemail@exemplo.com"
+            [(ngModel)]="contato.email"
+            required
+            email>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="telefone">Telefone</label>
+          <input
+            type="tel"
+            id="telefone"
+            name="telefone"
+            placeholder="(00) 00000-0000"
+            [(ngModel)]="contato.telefone"
+            required>
+        </div>
+
+        <div class="form-group">
+          <label for="assunto">Assunto</label>
+          <input
+            type="text"
+            id="assunto"
+            name="assunto"
+            placeholder="Sobre o que é sua mensagem?"
+            [(ngModel)]="contato.assunto"
+            required>
+        </div>
+      </div>
+
+      <div class="form-group full-width">
+        <label for="mensagem">Mensagem</label>
+        <textarea
+          id="mensagem"
+          name="mensagem"
+          rows="6"
+          placeholder="Escreva sua mensagem, dúvida ou solicitação..."
+          [(ngModel)]="contato.mensagem"
+          required></textarea>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn-enviar" [disabled]="contatoForm.invalid">
+          Enviar Dados
+        </button>
+      </div>
+
+    </form>
+  </section>
+
+</main>
+
+<!-- RODAPÉ DE CONTATOS -->
+<footer class="contatos-footer">
+  <h2 class="grid-title">Outras Formas de Contato</h2>
+  <p>📍 Estrada Rural, Km 5 - Zona Rural</p>
+  <p>📞 (21) 99999-9999</p>
+  <p>✉️ contato@fazendaparaiso.com.br</p>
+</footer>

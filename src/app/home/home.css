@@ -1,0 +1,177 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background-color: #FFF3C8;
+  color: #458393;
+}
+
+/* BANNER */
+.banner {
+  width: 100%;
+  height: 320px;
+  background-image: url('https://picsum.photos/seed/fazendabanner/1600/500');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-overlay {
+  background-color: rgba(69, 131, 147, 0.55);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.banner-title {
+  color: #FFF3C8;
+  font-size: 3rem;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.banner-subtitle {
+  color: #E5CB90;
+  font-size: 1.3rem;
+  margin-top: 10px;
+}
+
+/* MENU HORIZONTAL */
+.menu {
+  background-color: #34A99D;
+  width: 100%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.menu-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.menu-list li {
+  margin: 0;
+}
+
+.menu-link {
+  display: block;
+  padding: 16px 28px;
+  color: #FFF3C8;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.menu-link:hover,
+.menu-link.active {
+  background-color: #458393;
+  color: #E5CB90;
+}
+
+/* CONTEÚDO / GRIDS */
+.content {
+  padding: 40px 6%;
+}
+
+.grid-section {
+  margin-bottom: 50px;
+}
+
+.grid-title {
+  color: #458393;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  border-left: 6px solid #34A99D;
+  padding-left: 12px;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.grid-item {
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  border: 3px solid #E5CB90;
+}
+
+.grid-item img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.grid-item img:hover {
+  transform: scale(1.08);
+}
+
+/* QUEM SOMOS */
+.about {
+  background-color: #E5CB90;
+  padding: 40px 8%;
+  text-align: center;
+}
+
+.about p {
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.7;
+  color: #458393;
+  font-size: 1.05rem;
+}
+
+/* CONTATOS / FOOTER */
+.contatos {
+  background-color: #458393;
+  color: #FFF3C8;
+  text-align: center;
+  padding: 30px 8%;
+}
+
+.contatos .grid-title {
+  color: #FFF3C8;
+  border-left: 6px solid #E5CB90;
+  display: inline-block;
+}
+
+.contatos p {
+  margin: 6px 0;
+  font-size: 1rem;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .image-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .banner-title {
+    font-size: 2rem;
+  }
+
+  .menu-list {
+    flex-direction: column;
+    text-align: center;
+  }
+}

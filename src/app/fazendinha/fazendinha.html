@@ -1,0 +1,66 @@
+<!-- fazendinha.component.html -->
+
+<!-- BANNER TOPO -->
+<header class="banner">
+  <div class="banner-overlay">
+    <h1 class="banner-title">Fazendinha</h1>
+    <p class="banner-subtitle">Um passeio encantador pelo mundo animal e pela natureza</p>
+  </div>
+</header>
+
+<!-- MENU HORIZONTAL -->
+<nav class="menu">
+  <ul class="menu-list">
+    <!-- Usamos routerLink no Angular para navegar sem recarregar a página -->
+    <li><a routerLink="/home" class="menu-link">Home</a></li>
+    <li><a routerLink="/quartos" class="menu-link">Quartos</a></li>
+    <li><a routerLink="/fazendinha" class="menu-link active">Fazendinha</a></li>
+    <li><a routerLink="/quem-somos" class="menu-link">Quem Somos</a></li>
+    <li><a routerLink="/contatos" class="menu-link">Contatos</a></li>
+  </ul>
+</nav>
+
+<!-- CORPO DO SITE -->
+<main class="content">
+
+  <!-- GRID 1: ANIMAIS -->
+  <section class="grid-section">
+    <h2 class="grid-title">Nossos Animais</h2>
+    <div class="image-grid">
+      <div class="grid-item">
+        <img src="https://picsum.photos/seed/cavalos/500/350" alt="Cavalos no pasto">
+      </div>
+      <div class="grid-item">
+        <img src="https://picsum.photos/seed/galinhas/500/350" alt="Galinheiro da fazenda">
+      </div>
+      <div class="grid-item">
+        <img src="https://picsum.photos/seed/vacas/500/350" alt="Vacas leiteiras">
+      </div>
+    </div>
+  </section>
+
+  <!-- GRID 2: HORTA E NATUREZA -->
+  <section class="grid-section">
+    <h2 class="grid-title">Horta e Natureza</h2>
+    <div class="image-grid">
+      <div class="grid-item">
+        <img src="https://picsum.photos/seed/horta1/500/350" alt="Horta orgânica">
+      </div>
+      <div class="grid-item">
+        <img src="https://picsum.photos/seed/frutas/500/350" alt="Frutas frescas colhidas na hora">
+      </div>
+      <div class="grid-item">
+        <img src="https://picsum.photos/seed/trilha/500/350" alt="Trilha no meio da mata">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- CONTATOS / FOOTER -->
+<footer class="contatos">
+  <h2 class="grid-title">Contatos</h2>
+  <p>📍 Estrada Rural, Km 5 - Zona Rural</p>
+  <p>📞 (21) 99999-9999</p>
+  <p>✉️ contato@fazendaparaiso.com.br</p>
+</footer>
